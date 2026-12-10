@@ -2,8 +2,8 @@
 // @name         Hide X.com Ads
 // @namespace    hide-x-ads
 // @version      3.4.0
-// @updateURL    https://raw.githubusercontent.com/YOUR_USERNAME/hide-x-ads/main/hide-x-ads.user.js
-// @downloadURL  https://raw.githubusercontent.com/YOUR_USERNAME/hide-x-ads/main/hide-x-ads.user.js
+// @updateURL    https://raw.githubusercontent.com/dongdongitx/hide-x-ads/main/hide-x-ads.user.js
+// @downloadURL  https://raw.githubusercontent.com/dongdongitx/hide-x-ads/main/hide-x-ads.user.js
 // @license      MIT
 // @description  隐藏 X.com 上的推广内容（推广推文、推广话题、推荐用户等）
 // @match        https://x.com/*
