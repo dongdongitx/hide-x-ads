@@ -17,7 +17,7 @@ iOS / Safari 15.4 or later, plus the free [Userscripts](https://itunes.apple.com
 
 1. Install Userscripts from the App Store.
 2. Enable the extension in Safari settings and allow it to access x.com.
-3. Open the [install link](https://raw.githubusercontent.com/YOUR_USERNAME/hide-x-ads/main/hide-x-ads.user.js) in Safari.
+3. Open the [install link](https://raw.githubusercontent.com/dongdongitx/hide-x-ads/main/hide-x-ads.user.js) in Safari.
 4. Tap the Userscripts extension popup and follow the install prompt.
 5. Reload x.com.
 
