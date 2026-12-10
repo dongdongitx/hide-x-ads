@@ -17,7 +17,7 @@ iOS / Safari 15.4 或更高版本，以及免费扩展 [Userscripts](https://itu
 
 1. 从 App Store 安装 Userscripts。
 2. 在 Safari 设置中启用该扩展，并允许它访问 x.com。
-3. 用 Safari 打开[安装链接](https://raw.githubusercontent.com/YOUR_USERNAME/hide-x-ads/main/hide-x-ads.user.js)。
+3. 用 Safari 打开[安装链接](https://raw.githubusercontent.com/dongdongitx/hide-x-ads/main/hide-x-ads.user.js)。
 4. 点开 Userscripts 扩展弹窗，按提示安装。
 5. 刷新 x.com。
 
